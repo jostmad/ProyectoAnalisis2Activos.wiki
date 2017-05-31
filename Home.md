@@ -1,4 +1,6 @@
-#Estándar de Programación
+#Estándar de Programación C#
+
+https://docs.microsoft.com/es-es/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 
 
